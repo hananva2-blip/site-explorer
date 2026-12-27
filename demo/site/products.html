@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Demo shop</title><nav><a href="/">Home</a> <a href="/products">Products</a> <a href="/about">About</a> <a href="/contact">Contact</a> <a href="/logout">Log out</a></nav>
+<h1>Products</h1>
+<p id="count">2 phones</p>
+<button onclick="document.querySelector('#list').sort()">Sort by price</button>
+<button onclick="document.querySelector('#count').textContent = 'All'">Show all</button>
+<button onclick="fetch('/cart', { method: 'POST' }).then(r => r.json())">Add to cart</button>
+<button onclick="fetch('/cart/remove')">Remove from cart</button>
+<button onclick="location = '/details'">Details</button>

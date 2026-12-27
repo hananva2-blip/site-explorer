@@ -1,0 +1,10 @@
+{
+  "broken link": ["/summer-sale: answers 404", "#jobs is not on the page", "/reports: answers 500"],
+  "broken image": ["/team.png"],
+  "failed request": ["500 from /api/stock"],
+  "script error": [
+    "Cannot read properties of null (reading 'sort')",
+    "Zoom is not available",
+    "loadMap is not defined"
+  ]
+}
